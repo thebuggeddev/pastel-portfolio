@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bugged Dev Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'sage-bg': '#f0f6e6',
+              'sage-border': '#dce8d0',
+              'paper': '#fffef5',
+              'ink': '#2c3e2e',
+              'mint': '#d4edda',
+              'mint-dark': '#c3e6cb',
+              'soft-teal': '#a0e0e0',
+              'soft-yellow': '#fff475',
+              'soft-pink': '#ffcccb',
+              'accent-green': '#99d98c',
+            },
+            fontFamily: {
+              sans: ['Nunito', 'sans-serif'],
+              hand: ['Patrick Hand', 'cursive'],
+            },
+            boxShadow: {
+              'comic': '3px 3px 0px 0px rgba(44, 62, 46, 0.15)',
+              'comic-hover': '5px 5px 0px 0px rgba(44, 62, 46, 0.2)',
+              'comic-sm': '2px 2px 0px 0px rgba(44, 62, 46, 0.15)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f0f6e6;
+        color: #2c3e2e;
+      }
+      /* Custom scrollbar to match theme */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f0f6e6; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c3e6cb; 
+        border: 2px solid #f0f6e6;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #99d98c; 
+      }
+
+      /* Creative Animations */
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+        100% { transform: translateY(0px); }
+      }
+      .animate-float {
+        animation: float 4s ease-in-out infinite;
+      }
+      
+      @keyframes paperEnter {
+        from { opacity: 0; transform: translateY(15px) rotate(-1deg); }
+        to { opacity: 1; transform: translateY(0) rotate(0deg); }
+      }
+      .animate-enter {
+        animation: paperEnter 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      }
+
+      @keyframes wiggle {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-2deg); }
+        75% { transform: rotate(2deg); }
+      }
+      .hover-wiggle:hover {
+        animation: wiggle 0.4s ease-in-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
